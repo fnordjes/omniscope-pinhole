@@ -11,7 +11,9 @@ Design: `rig-35mm.sc` (SolidCraft). Renders: `rig-35mm.png`, `top-section.png`
 
 `exploded-view.png` is rendered from `rig-35mm-exploded.sc`, a copy of the
 design with all hardware and a reference 135 cassette modelled and moved apart.
-That copy is frozen: it does not follow parameter changes in `rig-35mm.sc`.
+That copy is frozen: it does not follow parameter changes in `rig-35mm.sc`,
+and it predates the middle gear plug (the gear still sits in a closed pocket
+there).
 
 ## How it works
 
@@ -49,6 +51,7 @@ That copy is frozen: it does not follow parameter changes in `rig-35mm.sc`.
 | Top cap | `stl/TopCap.stl` | 1 | top face on the bed |
 | Sprocket | `stl/Sprocket_x2.stl` | 2 | gear end on the bed |
 | Middle gear | `stl/IdlerGear.stl` | 1 | gear face on the bed, stem up |
+| Middle gear plug | `stl/IdlerPlug.stl` | 1 | flange on the bed |
 | Loading wheel | `stl/LoadWheel.stl` | 1 | closed face on the bed |
 | Rewind shaft (fork) | `stl/RewindShaft.stl` | 1 | fork up |
 | Take-up shaft | `stl/TakeupShaft.stl` | 1 | stem down |
@@ -70,18 +73,22 @@ No supports needed. All parts in PLA.
 | M3 × 10 cap screw + washer | 2 | sprocket axles, from below through the floor |
 | M3 × 10 cap screw + washer | 2 | through the cap into the top sprocket bearings |
 | M3 × 12 cap screw | 2 | thumbscrews, cap into body |
-| M3 × 6 cap screw + washer | 5 | mount plate (3), pinhole clamp (2) |
+| M3 × 6 cap screw + washer | 6 | mount plate (3), pinhole clamp (2), middle gear plug (1) |
 | Magnet 5 × 1 mm | 8 | 2 per pocket: cap top (2), lens cap (2) |
 | Felt washer, ~20 mm OD, 6 mm hole | 1 | rewind brake, between rewind knob and floor |
 | Can aluminium foil, max. 12 mm wide | 1 | pinhole |
 | Cord, ~2.5 mm | 1 | lens cap to the GoPro mount |
 | 135 cassette | 1 | supply |
 
-Washers: 9 in total. All M3 screws self-tap into 2.5 mm holes.
+Washers: 10 in total. All M3 screws self-tap into 2.5 mm holes.
 
 ## Assembly notes
 
 - Press a 623 bearing into the top of each sprocket.
+- **Middle gear:** it goes in from below. Push it, stem down, through the large
+  hole in the floor, slide the plug over the stem (flange down, sitting flush in
+  its recess, tab toward the back) and screw it to the floor with one M3 × 6
+  screw and washer through the tab. Then press the loading wheel onto the stem.
 - **Gear timing:** before fixing the cap, set the two sprockets so their teeth
   sit in the same perforation phase relative to the film. The gears allow
   steps of 1/12 turn (3.2 mm of film); the groove has about ±2 mm of radial
